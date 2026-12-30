@@ -1,0 +1,33 @@
+{
+  "title": "Two weakly coupled bound states, logarithmic binding rate, and spin-Gram splitting at a three-dimensional massive double-Weyl edge",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/double-weyl-3d-logarithmic-spin-gram-splitting",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "publication_date": "2026-12-30",
+  "description": "<p>We prove an unconditional two-state weak-coupling bound-state count, shared logarithmic binding rate and scalar constant, and exact second-order spin-Gram splitting formula for the three-dimensional four-component massive double-Weyl Hamiltonian with a localized nonnegative potential. Core Pauli-matrix Gram factorization, rank-two compression bounds, and Schur-complement inverse estimates are formalized in Lean 4 without sorry or custom axioms, alongside pure-Python 50-digit quadrature, 3D FFT spin-Gram checks, and 3D Hermite-Fourier Birman-Schwinger spectrum verification.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "double-Weyl Hamiltonian",
+    "anisotropic dispersion",
+    "weak coupling",
+    "Birman-Schwinger operator",
+    "spin-Gram splitting",
+    "bound states",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

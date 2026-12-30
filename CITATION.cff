@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Two weakly coupled bound states, logarithmic binding rate, and spin-Gram splitting at a three-dimensional massive double-Weyl edge"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/double-weyl-3d-logarithmic-spin-gram-splitting"
+license: CC-BY-4.0
+keywords:
+  - double-Weyl Hamiltonian
+  - anisotropic dispersion
+  - weak coupling
+  - Birman-Schwinger operator
+  - spin-Gram splitting
+  - bound states
+  - Lean 4

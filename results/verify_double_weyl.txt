@@ -1,0 +1,45 @@
+=== 1. 50-Digit mpmath Infrared Integral Verification ===
+  s= 1e-2: exact=0.0918149054025136547, err_sinh=3.341e-52, err_2d=1.67e-52
+  s= 1e-4: exact=0.183235889057180375, err_sinh=6.682e-52, err_2d=0.0
+  s= 1e-8: exact=0.366467799638657548, err_sinh=0.0, err_2d=0.0
+  s=1e-12: exact=0.5497016991595907, err_sinh=0.0, err_2d=0.0
+  [PASS] 3D anisotropic infrared integral matches (1/(16*pi))*ln((1+s)/s)
+
+=== 2. Axisymmetric Gaussian U(r) = exp(-r_p^2 - z^2): Exact Rate & Constant b (30-digit mpmath) ===
+  Independent direct check at eps=1e-4: res_sub=-0.169123215555, res_direct=-0.169123215555, diff=1.763e-24
+  Exact 1/A = 8/sqrt(pi) = 4.513516668382, A = 0.221556731363
+  eps=1e-4 : v_diag=0.5343336938, v*ln(1/eps)= 4.921395192, K_diag - A*ln(1/eps)=-0.169123215555
+  eps=1e-8 : v_diag=0.2558187907, v*ln(1/eps)= 4.712356271, K_diag - A*ln(1/eps)=-0.172208821646
+  eps=1e-12: v_diag=0.1680785578, v*ln(1/eps)= 4.644182179, K_diag - A*ln(1/eps)=-0.172239837
+  eps=1e-16: v_diag=0.1251531329, v*ln(1/eps)= 4.610811812, K_diag - A*ln(1/eps)=-0.172240147195
+  eps=1e-20: v_diag=0.09969270335, v*ln(1/eps)= 4.591018652, K_diag - A*ln(1/eps)=-0.172240150297
+  Converged scalar diagonal constant b_diag = -0.172240150328
+  [PASS] Axisymmetric Gaussian logarithmic rate & scalar constant verified to 30-digit working precision
+
+=== 3. 3D FFT Spin-Gram Splitting Verification ===
+  Axisymmetric Gaussian         : M=5.568328, max(|<UXZ>|,|<UYZ>|,delta_c) < 1e-14 (symmetry-protected zero)
+  2-Gaussian z-even             : M=3.300921, max(|<UXZ>|,|<UYZ>|,delta_c) < 1e-14 (symmetry-protected zero)
+  3-Gaussian asymmetric (N=48)  : M=4.449068, <UXZ>=1.019883e-03, <UYZ>=<1e-14 (zero), delta_c=9.169405e-04
+  3-Gaussian asymmetric (N=64)  : M=4.449068, <UXZ>=1.026162e-03, <UYZ>=<1e-14 (zero), delta_c=9.225858e-04
+  3-Gaussian asymmetric (N=80)  : M=4.449068, <UXZ>=1.026162e-03, <UYZ>=<1e-14 (zero), delta_c=9.225858e-04
+  Asymmetric Hermite            : M=6.835123, <UXZ>=-1.014511e-03, <UYZ>=1.332032e-03, delta_c=9.798671e-04
+  Shrinking-width 3-bump polarization test (R=0.5, centers (0,0,0), (R,0,0), (0,0,1)):
+    sigma=0.35: M=3.000000, <UXZ>=6.131132e-04, delta_c=8.174843e-04
+    sigma=0.25: M=3.000000, <UXZ>=1.889495e-03, delta_c=2.519327e-03
+    sigma=0.18: M=3.000000, <UXZ>=4.221591e-03, delta_c=5.628788e-03
+  [PASS] Spin-Gram splitting & symmetry-protection rules verified
+
+=== 4. Full 3D Birman-Schwinger Spectrum (Orthonormal 3D Hermite Basis) ===
+  3D Hermite-Fourier grid orthonormality error (56 modes): 1.409e-10
+  Exact M=7.266668 (FFT=7.266668), A=0.289132, <UXZ>=-1.293905e-03, delta_c=7.122410e-04
+  Negative half-gap E=-0.95: lambda_max=0.131615, v_min=7.597921
+  Negative half-gap E=-0.50: lambda_max=0.169297, v_min=5.906797
+  Negative half-gap E= 0.00: lambda_max=0.226294, v_min=4.419033
+  eps=1e-2 : v1=0.81514902, v2=0.81556763, v3=3.619152, 1/v1-A*L=-0.104730, 1/v2-A*L=-0.105360, (1/v1-1/v2)/v1=7.724517e-04
+  eps=1e-4 : v1=0.39678189, v2=0.39682635, v3=3.517194, 1/v1-A*L=-0.142724, 1/v2-A*L=-0.143006, (1/v1-1/v2)/v1=7.116021e-04
+  eps=1e-6 : v1=0.25901351, v2=0.25902529, v3=3.514751, 1/v1-A*L=-0.133697, 1/v2-A*L=-0.133873, (1/v1-1/v2)/v1=6.776153e-04
+  eps=1e-8 : v1=0.19200847, v2=0.19201315, v3=3.514617, 1/v1-A*L=-0.117896, 1/v2-A*L=-0.118023, (1/v1-1/v2)/v1=6.606163e-04
+  eps=1e-10: v1=0.15274036, v2=0.15274268, v3=3.514579, 1/v1-A*L=-0.110441, 1/v2-A*L=-0.110541, (1/v1-1/v2)/v1=6.506857e-04
+  [PASS] 3D Birman-Schwinger 2-state count, negative half-gap exclusion, and common constant b verified
+
+ALL PASS

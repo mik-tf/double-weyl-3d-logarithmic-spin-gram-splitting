@@ -1,0 +1,21 @@
+=== 1. 50-Digit mpmath Infrared Integral Verification ===
+  s= 1e-2: exact=0.0918149054025136547, err_sinh=3.341e-52, err_2d=1.67e-52
+  s= 1e-4: exact=0.183235889057180375, err_sinh=6.682e-52, err_2d=0.0
+  s= 1e-8: exact=0.366467799638657548, err_sinh=0.0, err_2d=0.0
+  s=1e-12: exact=0.5497016991595907, err_sinh=0.0, err_2d=0.0
+  [PASS] 3D anisotropic infrared integral matches (1/(16*pi))*ln((1+s)/s)
+
+=== 3. 3D FFT Spin-Gram Splitting Verification ===
+  Axisymmetric Gaussian         : M=5.568328, max(|<UXZ>|,|<UYZ>|,delta_c) < 1e-14 (symmetry-protected zero)
+  2-Gaussian z-even             : M=3.300921, max(|<UXZ>|,|<UYZ>|,delta_c) < 1e-14 (symmetry-protected zero)
+  3-Gaussian asymmetric (N=48)  : M=4.449068, <UXZ>=1.019883e-03, <UYZ>=<1e-14 (zero), delta_c=9.169405e-04
+  3-Gaussian asymmetric (N=64)  : M=4.449068, <UXZ>=1.026162e-03, <UYZ>=<1e-14 (zero), delta_c=9.225858e-04
+  3-Gaussian asymmetric (N=80)  : M=4.449068, <UXZ>=1.026162e-03, <UYZ>=<1e-14 (zero), delta_c=9.225858e-04
+  Asymmetric Hermite            : M=6.835123, <UXZ>=-1.014511e-03, <UYZ>=1.332032e-03, delta_c=9.798671e-04
+  Shrinking-width 3-bump polarization test (R=0.5, centers (0,0,0), (R,0,0), (0,0,1)):
+    sigma=0.35: M=3.000000, <UXZ>=6.131132e-04, delta_c=8.174843e-04
+    sigma=0.25: M=3.000000, <UXZ>=1.889495e-03, delta_c=2.519327e-03
+    sigma=0.18: M=3.000000, <UXZ>=4.221591e-03, delta_c=5.628788e-03
+  [PASS] Spin-Gram splitting & symmetry-protection rules verified
+
+CROSSCHECK PASS

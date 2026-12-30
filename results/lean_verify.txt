@@ -1,0 +1,51 @@
+⚠ [18250/18258] Replayed DoubleWeyl.SpinGramGap
+warning: DoubleWeyl/SpinGramGap.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18258] Ran DoubleWeyl.SpinGramGap:irArts
+warning: DoubleWeyl/SpinGramGap.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18258] Replayed DoubleWeyl.RankTwoCompression
+warning: DoubleWeyl/RankTwoCompression.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18258] Ran DoubleWeyl.RankTwoCompression:irArts
+warning: DoubleWeyl/RankTwoCompression.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18258] Replayed DoubleWeyl.SchurInverseError
+warning: DoubleWeyl/SchurInverseError.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18255/18258] Ran DoubleWeyl.SchurInverseError:irArts
+warning: DoubleWeyl/SchurInverseError.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18258 jobs).
+'DoubleWeyl.spin_gram_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubleWeyl.rank_two_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubleWeyl.schur_inverse_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker DoubleWeyl.SpinGramGap: exit 0
+leanchecker DoubleWeyl.RankTwoCompression: exit 0
+leanchecker DoubleWeyl.SchurInverseError: exit 0
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "ff3051449340d053af885ee1660320bf4239b2bc98b0c79bb49fadd5e9c94caf",
+  "lines": 71,
+  "theorems": [
+    "DoubleWeyl.spin_gram_gap",
+    "DoubleWeyl.rank_two_compression",
+    "DoubleWeyl.schur_inverse_error"
+  ],
+  "modules": [
+    "DoubleWeyl"
+  ],
+  "axioms": {
+    "DoubleWeyl.spin_gram_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DoubleWeyl.rank_two_compression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DoubleWeyl.schur_inverse_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}
