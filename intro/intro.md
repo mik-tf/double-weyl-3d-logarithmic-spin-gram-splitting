@@ -2,7 +2,7 @@
 title: "Two Weakly Coupled Bound States at a 3D Massive Double-Weyl Edge: Logarithmic Binding and Spin-Gram Splitting"
 author: "Michaël Perreault"
 description: "A plain-language companion to the proof that a 3D massive double-Weyl Hamiltonian traps exactly two weak-coupling bound states near the upper gap edge with a shared logarithmic rate and an exact second-order spin-Gram splitting."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** double-Weyl Hamiltonian, anisotropic dispersion, weak coupling, bound states, spin-Gram splitting, Birman-Schwinger operator.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822497](https://doi.org/10.5281/zenodo.25822497). Preprint. CC BY 4.0.*
 
 # Why two levels emerge in three dimensions {#sec.intro}
 

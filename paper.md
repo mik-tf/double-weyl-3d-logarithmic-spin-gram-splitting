@@ -2,7 +2,7 @@
 title: "Two weakly coupled bound states, logarithmic binding rate, and spin-Gram splitting at a three-dimensional massive double-Weyl edge"
 author: "Michaël Perreault"
 description: "For the 3D four-component massive double-Weyl Hamiltonian with a localized nonnegative potential, we prove an unconditional weak-coupling count of two bound states near the upper gap edge, a shared logarithmic binding rate and scalar constant, and an exact second-order spin-Gram splitting formula with Lean 4 formalization."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 81Q10, 35P15, 47A55.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822497](https://doi.org/10.5281/zenodo.25822497). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -352,7 +352,7 @@ The theorems proved here are unconditional for the two-state count and common lo
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/double-weyl-3d-logarithmic-spin-gram-splitting; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/double-weyl-3d-logarithmic-spin-gram-splitting (DOI: 10.5281/zenodo.25822497).
 
 The verification bundle contains four groups of artifacts:
 

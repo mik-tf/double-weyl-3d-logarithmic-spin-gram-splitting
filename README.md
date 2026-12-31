@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822497.svg)](https://doi.org/10.5281/zenodo.25822497)
 
 Target repository (prerelease): https://github.com/mik-tf/double-weyl-3d-logarithmic-spin-gram-splitting
 
